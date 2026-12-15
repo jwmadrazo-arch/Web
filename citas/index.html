@@ -134,8 +134,8 @@
   var API = document.querySelector('meta[name="api-citas"]').content.replace(/\/$/, "");
   var WA = "524428508166";
   var INFO = {
-    estetica: { titulo: "Valoración de medicina estética", desc: "Labios, nariz, líneas de expresión, rellenos, bioestimuladores y armonización", total: 500,
-                nota: "Su anticipo de $500 es la valoración completa: ese día no paga nada más por la consulta." },
+    estetica: { titulo: "Valoración de medicina estética", desc: "Labios, nariz, líneas de expresión, rellenos, bioestimuladores y armonización", total: 1000,
+                nota: "Consulta de $1,000: aparta con $500 y el resto lo paga el día de su cita." },
     cadera:   { titulo: "Valoración de cadera", desc: "Con ultrasonido en consultorio", total: 1000,
                 nota: "Consulta de $1,000 con ultrasonido: aparta con $500 y el resto lo paga el día de su cita. Si tiene radiografía de pelvis, tráigala." },
     rodilla:  { titulo: "Valoración de rodilla", desc: "Con ultrasonido en consultorio", total: 1000,
@@ -219,7 +219,7 @@
       $v.innerHTML = '<section class="card inicio"><p class="k">Paso 1 de 3</p><h2>¿Qué cita necesita?</h2><div class="bloques">' +
         '<div class="bloque" role="group" aria-labelledby="b-est"><h3 id="b-est">Medicina estética facial</h3>' +
         "<p>Labios, nariz, líneas de expresión y armonización</p>" +
-        op("estetica", "Valoración estética", "$500") + op("estetica_proc", "Procedimiento estético", "Se aparta con $500") + "</div>" +
+        op("estetica", "Valoración estética", "$1,000, aparta con $500") + op("estetica_proc", "Procedimiento estético", "Se aparta con $500") + "</div>" +
         '<div class="bloque" role="group" aria-labelledby="b-art"><h3 id="b-art">Dolor articular</h3>' +
         "<p>Infiltraciones guiadas por ultrasonido</p>" +
         op("", "Valoración con ultrasonido", "$1,000, aparta con $500", "val") +
